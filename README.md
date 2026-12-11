@@ -18,12 +18,6 @@ Construo interfaces web com Angular e TypeScript, integrando com APIs REST e pri
 
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,figma,postman" alt="Ferramentas" />
 
-### 📌 Projetos em destaque
-
-- **[Projeto 1](link)** — descrição curta e stack
-- **[Projeto 2](link)** — descrição curta e stack
-- **[Projeto 3](link)** — descrição curta e stack
-
 ### 📚 Estudando agora
 
 Testes unitários, arquitetura front-end e boas práticas de engenharia.
