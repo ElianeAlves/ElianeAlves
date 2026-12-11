@@ -2,11 +2,21 @@
 
 **Desenvolvedora Front-end Angular** com 4 anos de experiência, expandindo para back-end com Java e Spring Boot.
 
-Trabalho com interfaces para e-commerce, portais de notícias e software de GRC, com foco em código organizado e componentes reutilizáveis.
+Construo interfaces web com Angular e TypeScript, integrando com APIs REST e priorizando código organizado e componentes reutilizáveis.
 
 ### 🛠️ Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,tailwind,reactivex,bootstrap,sass,git,github,gitlab,vscode,idea,figma,java,spring,postgres,postman" alt="Tecnologias e ferramentas" />
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,tailwind,reactivex,bootstrap,sass" alt="Tecnologias de front-end" />
+
+**Back-end e banco de dados**
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres" alt="Tecnologias de back-end" />
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,figma,postman" alt="Ferramentas" />
 
 ### 📌 Projetos em destaque
 
@@ -24,22 +34,16 @@ Testes unitários, arquitetura front-end e boas práticas de engenharia.
 
 ### 📫 Contato
 
-### 📫 Contato
-
 <a href="https://www.linkedin.com/in/eliane-alves96/">
   <img src="https://skillicons.dev/icons?i=linkedin" width="32" alt="LinkedIn" />
 </a>
-&nbsp;
+
 <a href="mailto:elianealves.melo96@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" width="32" alt="E-mail" />
 </a>
-&nbsp;
-<a href="https://wa.me/55SEUNUMEROCOMDDD">
+
+<a href="https://wa.me/5511987032998">
   <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" alt="WhatsApp" />
 </a>
-
-- [LinkedIn](https://www.linkedin.com/in/eliane-alves96/)
-- [elianealves.melo96@gmail.com](mailto:elianealves.melo96@gmail.com)
-- [WhatsApp](https://wa.me/5511987032998)
 
 ⭐ Obrigada por visitar meu perfil!
