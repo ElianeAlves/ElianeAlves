@@ -46,4 +46,5 @@ Testes unitários, arquitetura front-end e boas práticas de engenharia.
   <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" alt="WhatsApp" />
 </a>
 
+
 ⭐ Obrigada por visitar meu perfil!
