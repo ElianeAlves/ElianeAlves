@@ -1,6 +1,8 @@
 # Olá! 👋 Eu sou Eliane Alves
 
-### 💻 Desenvolvedora Front-end | Angular | Desenvolvimento Web
+💻 Desenvolvedora Full Stack
+
+🚀 Angular | TypeScript | Java | Spring Boot
 
 Sou apaixonada por tecnologia e desenvolvimento de soluções digitais. Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução profissional.
 
