@@ -11,7 +11,7 @@ Sou apaixonada por tecnologia e desenvolvimento de soluções digitais. Estou se
 ### 🚀 Tecnologias e ferramentas
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,reactivex,bootstrap,sass,git,github,vscode,figma,java" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,tailwind,reactivex,bootstrap,sass,git,github,gitlab,vscode,idea,figma,java,postgres,postman" />
 </div>
 
 - **Front-end:** HTML5, CSS3, JavaScript, TypeScript
@@ -58,6 +58,8 @@ Confira meus repositórios para conhecer meus projetos e minha evolução como d
   </div> elianealves.melo96@gmail.com
 
 ---
+
+<img src="https://github-readme-stats.vercel.app/api?username=ElianeAlves&show_icons=true&theme=tokyonight" />
 
 ⭐ Obrigada por visitar meu perfil!
 
