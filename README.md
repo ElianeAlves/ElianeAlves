@@ -1,8 +1,8 @@
-# Olá! 👋 Eu sou [Seu Nome]
+# Olá! 👋 Eu sou Eliane Alves
 
-### 💻 Desenvolvedor(a) Front-end | Angular | Desenvolvimento Web
+### 💻 Desenvolvedora Front-end | Angular | Desenvolvimento Web
 
-Sou apaixonado(a) por tecnologia e desenvolvimento de soluções digitais. Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução profissional.
+Sou apaixonada por tecnologia e desenvolvimento de soluções digitais. Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução profissional.
 
 ---
 
@@ -14,7 +14,7 @@ Sou apaixonado(a) por tecnologia e desenvolvimento de soluções digitais. Estou
 
 - **Front-end:** HTML5, CSS3, JavaScript, TypeScript
 - **Frameworks:** Angular
-- **Bibliotecas:** Angular Material
+- **Bibliotecas:** Angular Material, PrimeNG
 - **Versionamento:** Git e GitHub
 - **Ferramentas:** VS Code
 
@@ -48,9 +48,8 @@ Confira meus repositórios para conhecer meus projetos e minha evolução como d
 
 ### 📫 Entre em contato
 
-- **LinkedIn:** [Seu LinkedIn](https://linkedin.com/)
-- **GitHub:** [Seu GitHub](https://github.com/SEU-USUARIO)
-- **E-mail:** seuemail@email.com
+- **LinkedIn:** [Eliane Alves](https://www.linkedin.com/in/eliane-alves96/)
+- **E-mail:** elianealves.melo96@gmail.com
 
 ---
 
