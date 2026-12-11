@@ -24,7 +24,22 @@ Testes unitários, arquitetura front-end e boas práticas de engenharia.
 
 ### 📫 Contato
 
+### 📫 Contato
+
+<a href="https://www.linkedin.com/in/eliane-alves96/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="32" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:elianealves.melo96@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="32" alt="E-mail" />
+</a>
+&nbsp;
+<a href="https://wa.me/55SEUNUMEROCOMDDD">
+  <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" alt="WhatsApp" />
+</a>
+
 - [LinkedIn](https://www.linkedin.com/in/eliane-alves96/)
-- elianealves.melo96@gmail.com
+- [elianealves.melo96@gmail.com](mailto:elianealves.melo96@gmail.com)
+- [WhatsApp](https://wa.me/5511987032998)
 
 ⭐ Obrigada por visitar meu perfil!
