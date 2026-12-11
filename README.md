@@ -9,14 +9,14 @@ Sou apaixonada por tecnologia e desenvolvimento de soluções digitais. Estou se
 ### 🚀 Tecnologias e ferramentas
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,reactivex,bootstrap,sass,git,github,vscode,figma,java" />
 </div>
 
 - **Front-end:** HTML5, CSS3, JavaScript, TypeScript
-- **Frameworks:** Angular
-- **Bibliotecas:** Angular Material, PrimeNG
+- **Frameworks:** Angular 14+
+- **Bibliotecas:** Angular Material, PrimeNG, Bootstrap4
 - **Versionamento:** Git e GitHub
-- **Ferramentas:** VS Code
+- **Ferramentas:** VS Code, Figma, Postman
 
 ---
 
@@ -42,17 +42,21 @@ Sou apaixonada por tecnologia e desenvolvimento de soluções digitais. Estou se
 
 ### 📌 Projetos em destaque
 
-Confira meus repositórios para conhecer meus projetos e minha evolução como desenvolvedor(a).
+Confira meus repositórios para conhecer meus projetos e minha evolução como desenvolvedora.
 
 ---
 
 ### 📫 Entre em contato
 
-- **LinkedIn:** [Eliane Alves](https://www.linkedin.com/in/eliane-alves96/)
-- **E-mail:** elianealves.melo96@gmail.com
+- <div align="left">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </div> [Eliane Alves](https://www.linkedin.com/in/eliane-alves96/)
+- <div align="left">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </div> elianealves.melo96@gmail.com
 
 ---
 
-⭐ Obrigado(a) por visitar meu perfil!
+⭐ Obrigada por visitar meu perfil!
 
 
