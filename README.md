@@ -8,6 +8,10 @@ Sou apaixonado(a) por tecnologia e desenvolvimento de soluções digitais. Estou
 
 ### 🚀 Tecnologias e ferramentas
 
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,git,github,vscode" />
+</div>
+
 - **Front-end:** HTML5, CSS3, JavaScript, TypeScript
 - **Frameworks:** Angular
 - **Bibliotecas:** Angular Material
@@ -51,3 +55,5 @@ Confira meus repositórios para conhecer meus projetos e minha evolução como d
 ---
 
 ⭐ Obrigado(a) por visitar meu perfil!
+
+
