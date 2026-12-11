@@ -50,12 +50,12 @@ Confira meus repositórios para conhecer meus projetos e minha evolução como d
 
 ### 📫 Entre em contato
 
-- <div align="left">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </div> [Eliane Alves](https://www.linkedin.com/in/eliane-alves96/)
-- <div align="left">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </div> elianealves.melo96@gmail.com
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</div> [Eliane Alves](https://www.linkedin.com/in/eliane-alves96/)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</div> elianealves.melo96@gmail.com
 
 ---
 
