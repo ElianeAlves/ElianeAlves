@@ -24,7 +24,6 @@ Testes unitários, arquitetura front-end e boas práticas de engenharia.
 
 ### 📊 Estatísticas do GitHub
 
-<img src="https://github-readme-stats.vercel.app/api?username=ElianeAlves&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub de Eliane Alves" />
 
 ### 📫 Contato
 
